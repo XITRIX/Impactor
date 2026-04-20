@@ -19,6 +19,8 @@ image.workspace = true
 goblin.workspace = true
 zip.workspace = true
 flate2.workspace = true
+zeroconf = "0.18"
+if-addrs = "0.15"
 plume_core = { path = "../plume_core", features = ["tweaks"] }
 plume_store = { path = "../plume_store" }
 decompress = { path = "../../3rdparty/decompress" }
